@@ -1,0 +1,28 @@
+# Python
+myenv/
+venv/
+__pycache__/
+*.pyc
+
+# ESP32 / Build
+.dist/
+build/
+.pio/
+
+# Large folders
+archive/
+Arduino IDE/
+dataset/
+
+# Media files
+*.zip
+*.avi
+*.mp3
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# OS
+.DS_Store
+Thumbs.db
